@@ -13,13 +13,10 @@
 // END_PREFERENCES
 
 // BEGIN_INCLUDE
-#include "map\testshiftanimate.dmm"
+#include "map\testpixelshift.dmm"
 #include "src\_layers.dm"
 #include "src\basic-test-project.dm"
-#include "src\cookies.dm"
 #include "src\mob.dm"
-#include "src\pod_drop.dm"
-#include "src\table.dm"
 #include "src\turf.dm"
 // END_INCLUDE
 
